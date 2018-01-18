@@ -34,7 +34,7 @@ Edit **.htaccess** in /gisportal/ folder and remove comment to get this:
 If after complete setup you get errors on start screen use this instead of last line
 
 ```
-	#RewriteRule ^(.*)$ index.php?/$1 [L]
+	RewriteRule ^(.*)$ index.php?/$1 [L]
 ```
 ### 3. Gisportal config.php
 Edit **/gisportal/application/config/config.php**:
