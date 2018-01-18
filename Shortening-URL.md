@@ -22,7 +22,7 @@ Alias /gisapp/ /var/www/html/gisapp/
 
 ```
 ### 2. Gisportal .htaccess
-Edit .htaccess in /gisportal/ folder and remove comment to get this:
+Edit **.htaccess** in /gisportal/ folder and remove comment to get this:
 
 ```
 	RewriteEngine On
@@ -37,7 +37,7 @@ If after complete setup you get errors on start screen use this instead of last 
 	#RewriteRule ^(.*)$ index.php?/$1 [L]
 ```
 ### 3. Gisportal config.php
-Edit `/gisportal/application/config/config.php':
+Edit **/gisportal/application/config/config.php**:
 
 ```
 	$config['base_url'] = 'http://your_server/'; //just remove gisportal/ part
@@ -46,7 +46,7 @@ Edit `/gisportal/application/config/config.php':
 ```
 
 ### 4. Gisapp settings.js
-Edit settngs at the bottom of `gisapp/client_common/settings.js` like this:
+Edit settings at the bottom of **gisapp/client_common/settings.js** like this:
 
 ```
 	Eqwc.settings.gisPortalRoot = '/';
@@ -55,4 +55,4 @@ Edit settngs at the bottom of `gisapp/client_common/settings.js` like this:
 ```
 
 ### 5. Restart Apache
-Restart Apache and Open web browser to try this (better to close and reopen browser if you have link previously opened). If you have problems look first at 2. above!
+Restart Apache and Open web browser to try this (better to close and reopen browser if you have link previously opened). If you have problems look first at point nr. 2. above!
