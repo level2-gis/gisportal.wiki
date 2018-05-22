@@ -55,4 +55,4 @@ Edit settings at the bottom of **gisapp/client_common/settings.js** like this:
 ```
 
 ### 5. Restart Apache
-Restart Apache and Open web browser to try this (better to close and reopen browser if you have link previously opened). If you have problems look first at point nr. 2. above!
+Restart Apache and open web browser to try this (better to close and reopen browser if you have link previously opened). If you have problems look first at point nr. 2. above!
