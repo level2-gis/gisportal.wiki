@@ -2,6 +2,7 @@ With this guide you will remove **/gisportal/index.php** from URL.
 
 ### 1. Apache configuration
 Add this to VirtualHost tag for site hosting gisportal (above existing RewriteRules). Adjust your paths if necessary.
+> If you followed gisapp setup you have this configuration prepared in /etc/apache2/conf-enabled/gisapp.conf. Just edit that file and uncomment some lines to have configuration below:
 
 ```
 #Enable this when shortening gisportal URL
