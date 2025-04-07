@@ -14,7 +14,7 @@ Redirect /gisportal/ /
 
 #allow htaccess
 <Directory /var/www/>
-        Options Indexes FollowSymLinks
+        Options FollowSymLinks
         AllowOverride All
         Require all granted
 </Directory>
